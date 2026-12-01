@@ -1,0 +1,14 @@
+{
+  "name": "qEEG Neuro-Réa",
+  "short_name": "qEEG",
+  "description": "Formation à l'EEG quantifié en neuro-réanimation et à Persyst",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f9",
+  "theme_color": "#1b2a41",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

@@ -18,7 +18,7 @@ Chaque cas porte un numéro (« cas n° … ») qui permet de le retrouver à l'
 ## Utilisation
 
 - **En local** : ouvrir `index.html` dans un navigateur. Aucune installation, aucun serveur, aucune dépendance externe : fonctionne hors ligne.
-- **En ligne (GitHub Pages)** : *Settings → Pages → Build and deployment → Deploy from a branch*, choisir `main` et le dossier `/ (root)`. Le site sera publié à `https://<compte>.github.io/formation-eeg-quantifie/`.
+- **En ligne** : https://sar-bordeaux.github.io/formation-eeg-quantifie/ (GitHub Pages, branche `main`, dossier `/ (root)`), aussi accessible depuis le [portail des applications du SAR](https://sar-bordeaux.github.io/). Installable sur téléphone (« Sur l'écran d'accueil »).
 
 ## Architecture (HTML/CSS/JavaScript, sans compilation)
 
